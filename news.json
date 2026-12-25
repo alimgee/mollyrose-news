@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "name": "Experimental mRNA vaccine shrinks neuroblastoma tumours by 70% in early lab tests",
+      "content": "Researchers at RCSI in Dublin have produced the first preclinical evidence that an mRNA vaccine can target neuroblastoma, one of the deadliest childhood cancers. In animal models the vaccine delayed tumour development by 10 to 11 days and reduced tumour size by 70%. This is early-stage research and has not yet been tested in humans, but the team say the first milestone on the road has been completed.............",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+      "date": "7th Dec 2026",
+      "provider": "ScienceDaily"
+    },
+    {
+      "name": "Barretstown's Christmas appeal wants to Sprinkle Some Magic for seriously ill children",
+      "content": "Barretstown has launched its Christmas appeal, Sprinkle Some Magic, with a goal of reaching 35,000 children and family members in 2027. The charity needs 10 million euro every year to keep its camps and programmes completely free for families, with 96% of that coming from donations.............",
+      "link": "https://www.mummypages.ie/barretstowns-christmas-appeal-wants-to-sprinkle-some-magic-for-seriously-ill-children",
+      "date": "4th Dec 2026",
+      "provider": "MummyPages"
+    },
+    {
+      "name": "Citroen expands Barretstown partnership to help more seriously ill children",
+      "content": "Citroen Ireland has expanded its partnership with Barretstown, growing the charity's fleet to six vehicles. The extra vans will help families across Ireland reach Barretstown's camps and programmes, removing one practical barrier for families living with serious illness.............",
+      "link": "https://www.completecar.ie/car-news/article/15424/Citroen-Barretstown-partnership-grows-with-two-new-vans",
+      "date": "29th Oct 2026",
+      "provider": "CompleteCar.ie"
+    },
+    {
+      "name": "Barretstown to establish Ireland's first Psychosocial Clinical Research Hub",
+      "content": "Barretstown has announced plans to establish Ireland's first Psychosocial Clinical Research Hub, as the charity welcomed its 175,000th camper. The aim is to make psychosocial care a standard part of every treatment plan for children and young people in Ireland living with cancer and other serious illnesses.............",
+      "link": "https://irishpharmacist.ie/news/barretstown-to-establish-irelands-first-psychosocial-clinical-research-hub/",
+      "date": "3rd Sep 2026",
+      "provider": "Irish Pharmacist"
+    },
+    {
+      "name": "Breakthrough in childhood brain cancer research",
+      "content": "An international group of scientists, including researchers at Trinity College Dublin, has identified a key molecular process that drives diffuse midline glioma, a rare and currently incurable childhood brain cancer. The findings could point the way to much-needed new treatments. The Irish Cancer Society helped fund the research.............",
+      "link": "https://www.tcd.ie/news_events/articles/2025/breakthrough-in-childhood-brain-cancer-research/",
+      "date": "21st May 2025",
+      "provider": "Trinity College Dublin"
+    },
+    {
+      "name": "MAGIC-I study to revolutionise childhood cancer care in Ireland",
+      "content": "Ireland's first clinical study of genomics in childhood cancer care has been launched. MAGIC-I is a five-year study that will carry out deep genomic analysis for all children and adolescents with cancer in Ireland, helping doctors choose the best treatment for each child and develop personalised treatments.............",
+      "link": "https://www.childrenshealthireland.ie/news/magic-i-study-to-revolutionise-childhood-cancer-care-in-ireland/",
+      "date": "1st May 2025",
+      "provider": "Children's Health Ireland"
+    },
+    {
       "name": "‘To look at your own child and know they are going to die is utterly indescribable’",
       "content": "Yavanna Keogh in one of a series of powerful blogs as she and her husband, Lar, watched cancer consume their son, Oscar.............",
       "link": "https://www.irishtimes.com/life-and-style/health-family/parenting/to-look-at-your-own-child-and-know-they-are-going-to-die-is-utterly-indescribable-1.4775477",
