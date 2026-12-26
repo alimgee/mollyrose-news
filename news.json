@@ -2,6 +2,14 @@
   "articles": [
     {
       "status": "current",
+      "name": "test 3",
+      "content": "test",
+      "link": "link",
+      "date": "2 Jan 2026",
+      "provider": "me"
+    },
+    {
+      "status": "current",
       "name": "test 2",
       "content": "test",
       "link": "link",
