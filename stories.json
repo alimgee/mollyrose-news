@@ -1,11 +1,3 @@
 {
-  "stories": [
-    {
-      "status": "hidden",
-      "story": "ignore",
-      "headline": "test only 1/1/27",
-      "name": "test",
-      "date": "1st Jan 2027"
-    }
-  ]
+  "stories": []
 }
