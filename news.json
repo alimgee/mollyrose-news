@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "status": "current",
+      "name": "Irish first for childhood brain cancer funding at UCC",
+      "content": " Dr Lily Keane, a researcher at APC Microbiome Ireland and University College Cork, has been awarded $50,000 (approximately €46,000) by The Cure Starts Now Foundation through the DIPG/DMG Collaborative, the foundation's first research grant in Ireland. The one-year project will investigate how to restore the immune system's ability to respond to diffuse midline glioma, an aggressive childhood brain cancer for which treatment options remain limited.............",
+      "link": "https://www.ucc.ie/en/apc/news/apc-news/irish-first-for-childhood-brain-cancer-funding.html",
+      "date": " 15th Dec 2026",
+      "provider": " University College Cork"
+    },
+    {
+      "status": "current",
+      "name": "Childhood Cancer Ireland looks back on 2026: \"The days we came together\"",
+      "content": " Childhood Cancer Ireland has shared a year-in-review video looking back on 2026, from its Life After Childhood Cancer Treatment programme at Barretstown to landmarks across Ireland lit gold for Childhood Cancer Awareness Month in September and the Light It Up Gold walk. The video closes with a thank you to the families, survivors, siblings and supporters who stood with them through the year.............",
+      "link": "ttps://www.facebook.com/reel/4624349174486530/",
+      "date": "30th Dec 2026",
+      "provider": "Childhood Cancer Ireland"
+    },
+    {
       "name": "Experimental mRNA vaccine shrinks neuroblastoma tumours by 70% in early lab tests",
       "content": "Researchers at RCSI in Dublin have produced the first preclinical evidence that an mRNA vaccine can target neuroblastoma, one of the deadliest childhood cancers. In animal models the vaccine delayed tumour development by 10 to 11 days and reduced tumour size by 70%. This is early-stage research and has not yet been tested in humans, but the team say the first milestone on the road has been completed.............",
       "link": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
