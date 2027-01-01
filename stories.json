@@ -1,7 +1,7 @@
 {
   "stories": [
     {
-      "status": "approved",
+      "status": "hidden",
       "story": "ignore",
       "headline": "test only 1/1/27",
       "name": "test",
