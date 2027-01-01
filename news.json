@@ -2,6 +2,38 @@
   "articles": [
     {
       "status": "current",
+      "name": "Dublin event launches White Paper on psychosocial care for children with cancer",
+      "content": "Under the Irish Presidency of the Council of the European Union, IMPACT-EU held a policy event at Trinity College Dublin on improving psychosocial care for children with cancer, organised by CCI Europe with the support of Childhood Cancer Ireland. The event marked the launch of the first IMPACT-EU White Paper, with recommendations for Ireland and EU Member States to strengthen psychosocial care for children and adolescents with cancer.............",
+      "link": "https://ccieurope.eu/impact-eu-policy-event-in-dublin-highlights-the-need-to-improve-psychosocial-care-for-children-and-adolescents-with-cancer/",
+      "date": "18th Nov 2026",
+      "provider": " CCI Europe"
+    },
+    {
+      "status": "current",
+      "name": "Irish Cancer Society Children's Christmas Appeal supports families facing childhood cancer",
+      "content": "Ray D'Arcy and DJ Dec Pierce launched the Irish Cancer Society Children's Christmas Appeal, urging the public to help ensure children with cancer and their families can access vital support free of charge. Donations support the Society's Children's Fund, which provides grants of up to €3,000 to families of children undergoing cancer treatment, as well as counselling, therapeutic camps, in-hospital support and Night Nursing care.............",
+      "link": " https://www.cancer.ie/our-news/press-release-ray-darcy-and-dj-dec-pierce-urge-the-public-to-support-the-irish-cancer-society",
+      "date": "30th Nov 2026",
+      "provider": "Irish Cancer Society"
+    },
+    {
+      "status": "current",
+      "name": "FDA grants breakthrough designation to technology that tests cancer drugs on a child's own cancer cells",
+      "content": "The US Food and Drug Administration has granted breakthrough device designation to the xDRIVE system, which pairs genomic information with tests of more than 150 approved drugs on a child's own cancer cells to help doctors prioritise treatment options within days. It is the first such designation to cover a proposed use across all paediatric cancer types, for children whose cancer has returned or resisted treatment.............",
+      "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+      "date": "5th Dec 2026",
+      "provider": " MedicalXpress"
+    },
+    {
+      "status": "current",
+      "name": "Targeted therapy leads to long-term remission in child with rare kidney cancer",
+      "content": "A boy diagnosed at age six with Wilms tumour, whose cancer repeatedly returned despite chemotherapy and radiation, remains cancer-free seven years after beginning gene-targeted treatment and two years after stopping it, according to a Johns Hopkins case report. The researchers stress this is a single patient's experience, but say it highlights the potential of matching treatment to the genetic changes driving a child's cancer.............",
+      "link": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.pdf",
+      "date": "14th Dec 2026",
+      "provider": "MedicalXpress"
+    },
+    {
+      "status": "current",
       "name": "Irish first for childhood brain cancer funding at UCC",
       "content": " Dr Lily Keane, a researcher at APC Microbiome Ireland and University College Cork, has been awarded $50,000 (approximately €46,000) by The Cure Starts Now Foundation through the DIPG/DMG Collaborative, the foundation's first research grant in Ireland. The one-year project will investigate how to restore the immune system's ability to respond to diffuse midline glioma, an aggressive childhood brain cancer for which treatment options remain limited.............",
       "link": "https://www.ucc.ie/en/apc/news/apc-news/irish-first-for-childhood-brain-cancer-funding.html",
